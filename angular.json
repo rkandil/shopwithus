@@ -7,7 +7,7 @@
   },
   "newProjectRoot": "projects",
   "projects": {
-    "EbayRipoff": {
+    "ShopWithUs": {
       "projectType": "application",
       "schematics": {
         "@schematics/angular:component": {
@@ -62,10 +62,10 @@
           "builder": "@angular/build:dev-server",
           "configurations": {
             "production": {
-              "buildTarget": "EbayRipoff:build:production"
+              "buildTarget": "ShopWithUs:build:production"
             },
             "development": {
-              "buildTarget": "EbayRipoff:build:development"
+              "buildTarget": "ShopWithUs:build:development"
             }
           },
           "defaultConfiguration": "development"

@@ -20,5 +20,5 @@ import { HeaderComponent } from './shared/components/header/header.component';
   `]
 })
 export class App {
-  protected readonly title = signal('EbayRipoff');
+  protected readonly title = signal('ShopWithUs');
 }
